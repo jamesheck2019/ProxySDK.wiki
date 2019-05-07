@@ -11,3 +11,5 @@
 ![https://i.postimg.cc/MHpZQ017/ure-Wiz193.png](https://i.postimg.cc/MHpZQ017/ure-Wiz193.png)
 
 ![https://i.postimg.cc/wMnKjD2T/ure-Wiz194.png](https://i.postimg.cc/wMnKjD2T/ure-Wiz194.png)
+
+![https://i.postimg.cc/L6MKw3JN/ure-Wiz195.png](https://i.postimg.cc/L6MKw3JN/ure-Wiz195.png)
