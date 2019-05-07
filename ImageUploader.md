@@ -5,3 +5,7 @@
 ![https://i.postimg.cc/5tBrWZD0/ure-Wiz190.png](https://i.postimg.cc/5tBrWZD0/ure-Wiz190.png)
 
 ![https://i.postimg.cc/BbXNby72/ure-Wiz191.png](https://i.postimg.cc/BbXNby72/ure-Wiz191.png)
+
+![https://i.postimg.cc/RVwptrVT/ure-Wiz192.png](https://i.postimg.cc/RVwptrVT/ure-Wiz192.png)
+
+![https://i.postimg.cc/MHpZQ017/ure-Wiz193.png](https://i.postimg.cc/MHpZQ017/ure-Wiz193.png)
