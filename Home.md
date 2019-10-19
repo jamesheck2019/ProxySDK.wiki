@@ -10,7 +10,7 @@
 * Easy installation using NuGet
 * Proxy Support
 
-# Functions:
+# Supported Providers:
 * gimmeproxy.com
 * ip2proxy.com
 * pubproxy.com
